@@ -2,6 +2,8 @@
 
 **Your second cursor. It shows you how, and does it for you if you want.**
 
+**[▶ Watch the demo](https://videotourl.com/videos/1796204354757-03197567-8b30-4b53-927f-935c7cb629fc.mp4)**
+
 Twin Cursor is a pink second cursor for your Mac that makes complicated software easy. Press
 **⌃⌥Space** and say what you want. In **Guide** mode the pink cursor points at the exact button in
 any app, a voice explains each step, and it waits for you to click. In **Do it** mode it does the
@@ -10,7 +12,7 @@ clicks itself while explaining out loud, so you still learn.
 Built in 2 days for the **H Company × 42AI Computer Use Agents Hackathon** (Paris, Nov 7–8, 2026).
 
 - **Try it live:** https://01a1ba29-1725-7969-bc8e-a4b8b4e2de94-8080.eur-1.aiven.app (Mac with Apple chip, Chrome)
-- **Demo video:** 2 minutes, Google Sheets (Do it) and rekordbox (Guide)
+- **Demo video:** [2 minutes](https://videotourl.com/videos/1796204354757-03197567-8b30-4b53-927f-935c7cb629fc.mp4), Google Sheets (Do it) and rekordbox (Guide)
 
 ![Home page](docs/screenshots/home.png)
 
